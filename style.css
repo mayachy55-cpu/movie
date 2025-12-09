@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f5f5f5;
+}
+h1, h2, h3 {
+    color: #333;
+}
+#add-movie-form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+input, button {
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #0056b3;
+}
+#search-input {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+}
+.movie-item {
+    background: white;
+    padding: 15px;
+    margin: 10px 0;
+    border-left: 5px solid #007bff;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+.movie-item button {
+    margin-left: 10px;
+    padding: 5px 10px;
+}
+.movie-item .edit-btn {
+    background-color: #28a745;
+}
+.movie-item .edit-btn:hover {
+    background-color: #1e7e34;
+}
+.movie-item .delete-btn {
+    background-color: #dc3545;
+}
+.movie-item .delete-btn:hover {
+    background-color: #c82333;
+}
+hr {
+    margin: 20px 0;
+}
